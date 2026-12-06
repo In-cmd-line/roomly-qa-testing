@@ -10,6 +10,7 @@ dist/
 review/
 roomly-qa-starter-final.zip
 .venv/
+/отчёт/
 __pycache__/
 .pytest_cache/
 artifacts/
